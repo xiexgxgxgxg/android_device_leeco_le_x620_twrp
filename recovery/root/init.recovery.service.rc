@@ -1,0 +1,2 @@
+service recovery /sbin/recovery
+    seclabel u:r:recovery:s0
