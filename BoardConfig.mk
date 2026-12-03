@@ -33,3 +33,5 @@ TW_DEFAULT_BRIGHTNESS := 128
 TW_USE_TOOLBOX := true
 TW_EXCLUDE_DEFAULT_USB_INIT := true
 TW_MTP_LEGACY := true
+# Keep the panel active while TWRP turns off the backlight and locks the UI.
+TW_NO_SCREEN_BLANK := true
